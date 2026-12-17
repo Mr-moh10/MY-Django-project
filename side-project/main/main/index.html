@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account</title>
+
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="signup-card">
+
+            <div class="logo">
+                <h2>My<span>Account</span></h2>
+            </div>
+
+            <h1>Create Account</h1>
+            <p class="subtitle">
+                Sign up to get started with us.
+            </p>
+
+            <form method="POST" action="">
+              
+
+                <div class="input-group">
+                    <label>First Name</label>
+                    <input type="text" name="first_name"
+                    placeholder="Enter your first name" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Last Name</label>
+                    <input type="text" name="last_name"
+                    placeholder="Enter your last name" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Username</label>
+                    <input type="text" name="username"
+                    placeholder="Choose a username"
+                    minlength="3" maxlength="20" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" name="email"
+                    placeholder="Enter your email" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" name="password"
+                    placeholder="Create a password"
+                    minlength="8" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Confirm Password</label>
+                    <input type="password" name="confirm_password"
+                    placeholder="Confirm your password" required>
+                </div>
+
+                <div class="terms">
+                    <input type="checkbox" required>
+                    <span>I agree to the Terms and Conditions</span>
+                </div>
+
+                <button type="submit">
+                    Create Account
+                </button>
+
+            </form>
+
+            <p class="login-link">
+                Already have an account?
+                <a href="{% url 'login_page' %}">Sign In</a>
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
